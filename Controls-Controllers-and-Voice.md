@@ -1,4 +1,4 @@
-# Controls, Controllers, and Voice
+# Controls, Controllers and Voice
 
 WolkaraForever supports the documented touch, keyboard, controller, and dictation paths. Grant device permissions only when you choose to use the corresponding feature. Simulator or source checks prove code paths, not physical controller, microphone, Metal, or gameplay behavior.
 

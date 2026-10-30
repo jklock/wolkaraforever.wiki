@@ -1,4 +1,4 @@
-# Credits, Licenses, and Upstream
+# Credits, Licenses and Upstream
 
 WolkaraForever builds on Tolkara and retains the repository's notices, licences, attribution, and non-affiliation statements. `platform/` carries the upstream source and its notices; consult the canonical files for complete terms.
 

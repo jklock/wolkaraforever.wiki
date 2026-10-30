@@ -1,4 +1,4 @@
-# UI Backup, Restore, and Performance
+# UI Backup, Restore and Performance
 
 Back up and restore only the documented UI configuration. Keep backups separate from game data and do not replace the mixed-state game configuration wholesale when changing graphics or input settings.
 
