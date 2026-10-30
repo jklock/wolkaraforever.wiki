@@ -1,10 +1,32 @@
-# App Language
+# App language
 
-App language controls WolkaraForever's own interface and is separate from the game language. A game-language change can require a download; an app-language change only redraws the launcher.
+> **Source of truth:** [docs/USING_WOLKARAFOREVER.md — App language](https://github.com/jklock/wolkaraforever/blob/main/docs/USING_WOLKARAFOREVER.md#app-language) and [development/guides/LOCALIZATION.md](https://github.com/jklock/wolkaraforever/blob/main/development/guides/LOCALIZATION.md)
+>
+> **Last reviewed:** 2026-10-30
 
-Use the launcher's App language control. Technical game terms, file names, and error detail may remain untranslated where the source documentation says they must.
+WolkaraForever can be read in **English** or **German**, or follow your iPad.
 
-The setting takes effect immediately and does not require restart or reinstall. **System Default** follows the iPad's preferred language list. If a visible string is in an unexpected language, first distinguish the launcher setting from the selected game language; they are independent.
+Open the home screen and look at the **Game Edition** card. Its third row is **App language**:
 
-**Source of truth:** [app-language guidance](https://github.com/jklock/wolkaraforever/blob/main/docs/USING_WOLKARAFOREVER.md#app-language) and [localization guide](https://github.com/jklock/wolkaraforever/blob/main/development/guides/LOCALIZATION.md)
-**Last reviewed:** 2026-10-30
+| Choice | What it does |
+| --- | --- |
+| English | The launcher is drawn in English. |
+| Deutsch | The launcher is drawn in German. |
+| System Default | Follows the iPad's preferred-language list: German if that list prefers German, English otherwise. |
+
+The change applies as soon as you pick it — there is no restart, and the installation the page was showing stays exactly as it was. Everything WolkaraForever draws follows it: rows, alerts, menus, status and progress lines, the About page, the spoken descriptions VoiceOver reads, the in-game performance overlay, and the on-screen keyboard's own labels.
+
+## App language is not game language
+
+The row directly above it is **Game language**, and it is a different setting:
+
+- **App language** changes WolkaraForever's own interface. It costs nothing and downloads nothing.
+- **Game language** changes the text and audio World of Warcraft downloads. Changing it can require a multi-gigabyte download, and WolkaraForever will not let you press Play until the selected-language files are installed.
+
+The first time you choose German as the app language, the launcher asks whether it should change the game language too. It changes nothing about the game unless you say yes. Either answer is remembered and the question is not asked again; the Game language row is always there if you change your mind later.
+
+## If something looks wrong
+
+- **The launcher is still in the other language.** Check the App language row rather than the game language row; the two are separate. If it says *System Default*, the iPad's preferred language decides — choose English or Deutsch explicitly to override it.
+- **A message is still in English.** A few things are deliberately not translated: file names, WoW settings names, and the technical detail a failed download reports. The sentence around it is translated. See [the localization guide](https://github.com/jklock/wolkaraforever/blob/main/development/guides/LOCALIZATION.md).
+- **The App language row cannot be tapped.** It is disabled while the game is starting or running. Return to the launcher first.

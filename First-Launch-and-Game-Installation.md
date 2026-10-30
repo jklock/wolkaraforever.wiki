@@ -6,6 +6,8 @@ WolkaraForever does not distribute game data. It does not alter the original exe
 
 ## First launch
 
+![WolkaraForever home screen with Game Edition, Add-On Manager, Voice & Input Manager, Performance Manager, and UI Manager cards](https://raw.githubusercontent.com/jklock/wolkaraforever/main/docs/screenshots/launcher-home.jpg)
+
 1. Open **WolkaraForever** and choose **Forever**.
 2. Select the CDN region and game language you intend to use.
 3. Choose **Install** and keep the app foregrounded while it downloads and verifies the client.

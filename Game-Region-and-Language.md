@@ -1,14 +1,33 @@
-# Game Region and Language
+# Game region and language
 
-**Region** selects the CDN used for downloads. **Game language** controls the installed game text and audio locale. Neither changes an account, login portal, bindings, add-ons, or a running game.
+> **Source of truth:** [docs/USING_WOLKARAFOREVER.md](https://github.com/jklock/wolkaraforever/blob/main/docs/USING_WOLKARAFOREVER.md)
+>
+> **Last reviewed:** 2026-10-30
 
-Changing game language writes the documented locale configuration and may require a language update before Play is available. App language is a separate launcher-only setting.
+WolkaraForever has four settings that are easy to confuse. Two are the CDN region and the game's language; the other two are the app's own language and your account.
 
-## Keep the settings separate
+| Setting | Where it is | What it changes |
+| --- | --- | --- |
+| **Region** | Game Edition → Game language row's sheet → Region | Which Blizzard CDN you download from: Europe, Americas, Korea, or Taiwan. |
+| **Game language** | Game Edition → Game language row | The text and audio World of Warcraft downloads (`textLocale` and `audioLocale`). English, Spanish, and German. |
+| **App language** | Game Edition → App language row | WolkaraForever's own labels only. See [App language](App-Language). |
+| **Account** | In the game | Nothing here touches it. |
 
-Region selects one of the launcher-supported CDN regions: Europe, Americas, Korea, or Taiwan. Game language selects the game client text and audio that are downloaded. App language controls WolkaraForever labels and spoken accessibility text only. Account region and login portal remain the account's own concern.
+## What a game-language change does
 
-Neither region nor language changes a running session. Select the language before launch and allow its verification or download gate to finish. Choosing an app language never starts a game download.
+- Writes both `textLocale` and `audioLocale` to the game's configuration.
+- If the installed files belong to another language, marks the installation as requiring a language update, and downloads the selected-language files before Play becomes available.
+- Does **not** change the login region, the account, bindings, add-ons, or any other setting.
 
-**Source of truth:** [using the launcher](https://github.com/jklock/wolkaraforever/blob/main/docs/USING_WOLKARAFOREVER.md) and [localization guide](https://github.com/jklock/wolkaraforever/blob/main/development/guides/LOCALIZATION.md)
-**Last reviewed:** 2026-10-30
+## What no setting here does
+
+- Region and language do not change the game's login portal: your account's own region decides that, and choosing Americas does not move an account to the Americas.
+- The app language never starts a download. It is a redraw.
+- Neither setting changes anything about a running game; both are read when one starts.
+
+## German
+
+German is available in both places, and they are independent:
+
+- **Game language → German** downloads and configures the German client text and audio. It is the path described above, with the same update gate.
+- **App language → Deutsch** translates the launcher. The first time it is chosen, WolkaraForever offers once to set the game language to German as well; declining leaves the game untouched.

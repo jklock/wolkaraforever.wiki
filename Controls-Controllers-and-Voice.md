@@ -10,6 +10,8 @@ The in-game toolbar provides cursor, keyboard, gamepad, settings, and leave-game
 
 ## Voice setup
 
+![WolkaraForever key and button configuration with voice options](https://raw.githubusercontent.com/jklock/wolkaraforever/main/docs/screenshots/voice-configuration.jpg)
+
 Open **Key / Button Configuration**, enable button-to-talk, choose **Map a button**, press a supported keyboard or controller control, and select hold-to-talk or press-to-toggle. Run **Test Voice** before opening the game whenever the mapping changes. Voice uses Microphone and Speech Recognition permissions. Review the controller-collision warning before withholding a mapped control from the game.
 
 An app self-test proves session wiring and input routing, not that a person spoke, that a particular controller button was delivered by iPadOS, or that the game accepted text. Those are separate device or human evidence.
