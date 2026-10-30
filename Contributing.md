@@ -12,5 +12,5 @@ Platform, security, device tooling, release automation, and repository policy re
 4. Run the relevant layer gate, documentation gate, and focused suite; state explicitly what was not run.
 5. Classify evidence accurately: source, simulator, installed app, and human gameplay are different claims.
 
-**Source of truth:** [CONTRIBUTING.md](https://github.com/jklock/wolkaraforever/blob/main/CONTRIBUTING.md) and [repository workflow](https://github.com/jklock/wolkaraforever/blob/main/development/guides/REPOSITORY_WORKFLOW.md)
+**Source of truth:** [AGENTS.md](https://github.com/jklock/wolkaraforever/blob/main/AGENTS.md) and [repository workflow](https://github.com/jklock/wolkaraforever/blob/main/development/guides/REPOSITORY_WORKFLOW.md)
 **Last reviewed:** 2026-10-30
